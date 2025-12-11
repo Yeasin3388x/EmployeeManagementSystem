@@ -1,0 +1,42 @@
+[
+  {
+    "EmployeeID": 1,
+    "FullName": "ARAFAT YEASIN",
+    "Age": 20,
+    "Position": "Worker",
+    "Salary": 90000,
+    "VacationDays": 60
+  },
+  {
+    "EmployeeID": 2,
+    "FullName": "MAHMUD MD. MUNTASIR",
+    "Age": 23,
+    "Position": "Worker",
+    "Salary": 80000,
+    "VacationDays": 50
+  },
+  {
+    "EmployeeID": 3,
+    "FullName": "David Chen",
+    "Age": 28,
+    "Position": "General Manager",
+    "Salary": 190000,
+    "VacationDays": 90
+  },
+  {
+    "EmployeeID": 4,
+    "FullName": "Miss Lily",
+    "Age": 26,
+    "Position": "Assistant General Manager",
+    "Salary": 120000,
+    "VacationDays": 80
+  },
+  {
+    "EmployeeID": 5,
+    "FullName": "Miss Yu",
+    "Age": 28,
+    "Position": "CEO",
+    "Salary": 300000,
+    "VacationDays": 120
+  }
+]
